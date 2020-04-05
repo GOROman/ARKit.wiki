@@ -16,7 +16,7 @@ ARConfiguration defines a base class for the different options you can configure
 To implement the features of your AR experience, you create one of the following subclasses and run it on your session via run(with:). A session can run only one configuration at a time, so choose the one that best facilitates the desired AR experience.
 
 - ARWorldTrackingConfiguration
--- Tracks the device's position and orientation relative to any surfaces, people, or known images and objects that ARKit may find and track using the device's rear camera.
+* Tracks the device's position and orientation relative to any surfaces, people, or known images and objects that ARKit may find and track using the device's rear camera.
 
 - ARBodyTrackingConfiguration
 Enables you to track a person, planes, and images using the device's rear camera.
@@ -48,7 +48,7 @@ Enables people occlusion.
 - personSegmentationWithDepth
 Enables people occlusion based on whether the people in the camera feed are closer to the camera than the virtual content.
 
-> Important
+> **Important**
 >
 > Use supportsFrameSemantics(_:) to verify whether the iOS device supports the ARConfiguration.FrameSemantics you desire before setting frameSemantics.
 
@@ -56,7 +56,7 @@ Enables people occlusion based on whether the people in the camera feed are clos
 
 When you want to toggle features like plane detection, frame semantics, and environment texturing, you switch your configuration at runtime by calling run(with:) on your existing session. Where possible, ARKit maintains all the information collected during the session under the prior configuration, such as information about the physical environment and anchors.
 
->Note
+>**Note**
 >
 >When you switch your session between face-tracking and world-tracking configurations, the session doesn't maintain state.
 
