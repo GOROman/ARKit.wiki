@@ -23,3 +23,29 @@ Augmented reality (AR) describes user experiences that add 2D or 3D elements to 
 Augment the user's environment through either the front or back camera.
 
 前面または背面カメラのいずれかでユーザーの環境を拡張します。
+
+### Verifying Device Support and User Permission
+
+Check whether your app can use ARKit and respect user privacy at runtime.
+
+アプリがARKitを使用できるかどうか、実行時にユーザーのプライバシーを尊重できるかどうかをチェックします。
+
+### Managing Session Lifecycle and Tracking Quality
+
+Keep the user informed on the current session state and recover from interruptions.
+
+### class ARSession
+
+The main object you use to control an AR experience.
+
+### class [ARConfiguration]
+
+An object that defines the particular ARKit features enabled in your session at a given time.
+
+セッションで有効になっている特定の ARKit 機能を定義するオブジェクト。
+
+
+### class ARAnchor
+
+A position and orientation of something of interest in the physical environment.
+
