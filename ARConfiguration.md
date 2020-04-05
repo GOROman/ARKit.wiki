@@ -16,7 +16,7 @@ ARConfiguration defines a base class for the different options you can configure
 To implement the features of your AR experience, you create one of the following subclasses and run it on your session via run(with:). A session can run only one configuration at a time, so choose the one that best facilitates the desired AR experience.
 
 - ARWorldTrackingConfiguration
-Tracks the device's position and orientation relative to any surfaces, people, or known images and objects that ARKit may find and track using the device's rear camera.
+-- Tracks the device's position and orientation relative to any surfaces, people, or known images and objects that ARKit may find and track using the device's rear camera.
 
 - ARBodyTrackingConfiguration
 Enables you to track a person, planes, and images using the device's rear camera.
