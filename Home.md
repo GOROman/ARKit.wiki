@@ -38,7 +38,7 @@ Keep the user informed on the current session state and recover from interruptio
 
 The main object you use to control an AR experience.
 
-### class [ARConfiguration]
+### class [[ARConfiguration]]
 
 An object that defines the particular ARKit features enabled in your session at a given time.
 
