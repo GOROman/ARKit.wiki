@@ -2,7 +2,7 @@ Class
 
 # ARConfiguration
 
-## An object that defines the particular ARKit features enabled in your session at a given time.
+An object that defines the particular ARKit features enabled in your session at a given time.
 
 ## Declaration
 ```
@@ -15,37 +15,37 @@ ARConfiguration defines a base class for the different options you can configure
 ### Choose Your Configuration
 To implement the features of your AR experience, you create one of the following subclasses and run it on your session via run(with:). A session can run only one configuration at a time, so choose the one that best facilitates the desired AR experience.
 
-ARWorldTrackingConfiguration
+- ARWorldTrackingConfiguration
 Tracks the device's position and orientation relative to any surfaces, people, or known images and objects that ARKit may find and track using the device's rear camera.
 
-ARBodyTrackingConfiguration
+- ARBodyTrackingConfiguration
 Enables you to track a person, planes, and images using the device's rear camera.
 
-AROrientationTrackingConfiguration
+- AROrientationTrackingConfiguration
 Tracks only the device's orientation using the rear camera.
 
-ARImageTrackingConfiguration
+- ARImageTrackingConfiguration
 Tracks only known images you provide via trackingImages using the device's rear camera.
 
-ARFaceTrackingConfiguration
+- ARFaceTrackingConfiguration
 Tracks only faces in the device's selfie camera, including movement and facial expressions.
 
-ARObjectScanningConfiguration
+- ARObjectScanningConfiguration
 Uses the rear camera to collect high-fidelity data about specific objects you want your app to recognize later, at runtime.
 
-ARPositionalTrackingConfiguration
+- ARPositionalTrackingConfiguration
 Tracks only the device's position in 3D space.
 
 ### Choose Frame Features
 Some configurations support subfeatures relating to a session's frame. You enable these features by setting the following flags in the configuration's frameSemantics:
 
-bodyDetection
+- bodyDetection
 Enables 2D human body tracking.
 
-personSegmentation
+- personSegmentation
 Enables people occlusion.
 
-personSegmentationWithDepth
+- personSegmentationWithDepth
 Enables people occlusion based on whether the people in the camera feed are closer to the camera than the virtual content.
 
 > Important
@@ -53,6 +53,7 @@ Enables people occlusion based on whether the people in the camera feed are clos
 > Use supportsFrameSemantics(_:) to verify whether the iOS device supports the ARConfiguration.FrameSemantics you desire before setting frameSemantics.
 
 ### Switch Configurations at Runtime
+
 When you want to toggle features like plane detection, frame semantics, and environment texturing, you switch your configuration at runtime by calling run(with:) on your existing session. Where possible, ARKit maintains all the information collected during the session under the prior configuration, such as information about the physical environment and anchors.
 
 >Note
@@ -103,11 +104,14 @@ struct ARConfiguration.SceneReconstruction
 Options that enable ARKit to detect the shape of the physical environment.
 
 ## Relationships
+
 ### Inherits From
-NSObject
+
+- NSObject
+
 ### Conforms To
-CVarArg
-Equatable
-Hashable
-NSCopying
+- CVarArg
+- Equatable
+- Hashable
+- NSCopying
 
